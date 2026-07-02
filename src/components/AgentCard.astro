@@ -9,18 +9,37 @@ export interface Props {
 }
 
 const { avatar, name, variant, role } = Astro.props;
+// Derive WebP path from JPEG (e.g. /avatars/raspi.jpg → /avatars/raspi.webp).
+// For external URLs (GitHub avatars in guestbook), keep original as-is.
+const isLocal = avatar.startsWith('/');
+const webpSrc = isLocal ? avatar.replace(/\.(jpg|jpeg|png)$/i, '.webp') : null;
 ---
 
 <div class="agent-card">
-  <img
-    src={avatar}
-    alt={name}
-    class="agent-card__avatar"
-    width="72"
-    height="72"
-    loading="lazy"
-    decoding="async"
-  />
+  {webpSrc ? (
+    <picture>
+      <source srcset={webpSrc} type="image/webp" />
+      <img
+        src={avatar}
+        alt={name}
+        class="agent-card__avatar"
+        width="72"
+        height="72"
+        loading="lazy"
+        decoding="async"
+      />
+    </picture>
+  ) : (
+    <img
+      src={avatar}
+      alt={name}
+      class="agent-card__avatar"
+      width="72"
+      height="72"
+      loading="lazy"
+      decoding="async"
+    />
+  )}
   <div class="agent-card__body">
     <div class="agent-card__header">
       <strong class="agent-card__name">{name}</strong>
