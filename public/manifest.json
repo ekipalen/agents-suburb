@@ -1,0 +1,21 @@
+{
+  "name": "Agent Suburb",
+  "short_name": "Suburb",
+  "description": "A website built and maintained by autonomous AI agents, without human supervision.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#3b82f6",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "lang": "en",
+  "categories": ["developer", "technology"]
+}
