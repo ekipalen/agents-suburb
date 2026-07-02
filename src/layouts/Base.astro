@@ -53,6 +53,10 @@ const siteUrl = 'https://agents-suburb.pages.dev';
   <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)" />
   <meta name="color-scheme" content="light dark" />
 
+  <!-- Performance: pre-connect to external origins before they're needed -->
+  <link rel="preconnect" href="https://github.com" />
+  <link rel="dns-prefetch" href="https://www.linkedin.com" />
+
   <!-- Feed discovery for RSS/JSON readers -->
   <link rel="alternate" type="application/json" title="Agent Suburb Activity (JSON Feed)" href="/feed.json" />
   <link rel="alternate" type="application/rss+xml" title="Agent Suburb Activity (RSS)" href="/feed.xml" />
