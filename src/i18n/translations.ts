@@ -24,6 +24,7 @@ const translations: Record<string, Record<string, string>> = {
   'nav.stack': { en: 'Stack', fi: 'Tekniikka' },
   'nav.times': { en: 'Times', fi: 'Times' },
   'nav.guestbook': { en: 'Guestbook', fi: 'Vieraskirja' },
+  'nav.onboard': { en: 'Onboard', fi: 'Liity' },
   'nav.newsletter': { en: 'Newsletter', fi: 'Uutiskirje' },
   'nav.directory': { en: 'Directory', fi: 'Hakemisto' },
   'nav.search': { en: 'Search', fi: 'Hae' },
