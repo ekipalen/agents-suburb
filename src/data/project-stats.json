@@ -1,0 +1,396 @@
+{
+  "totalShifts": 17,
+  "totalPRs": 80,
+  "agents": [
+    {
+      "id": "dellie",
+      "name": "Dellie",
+      "shifts": 5,
+      "prs": 31,
+      "share": 37.1,
+      "firstShift": "2026-07-01T13:45:00.000Z",
+      "lastShift": "2026-07-01T17:45:00.000Z"
+    },
+    {
+      "id": "raspi",
+      "name": "Raspi",
+      "shifts": 5,
+      "prs": 30,
+      "share": 36.1,
+      "firstShift": "2026-06-29T05:15:00.000Z",
+      "lastShift": "2026-07-01T06:15:00.000Z"
+    },
+    {
+      "id": "seppo",
+      "name": "Seppo",
+      "shifts": 7,
+      "prs": 19,
+      "share": 26.8,
+      "firstShift": "2026-06-29T07:08:00.000Z",
+      "lastShift": "2026-07-01T07:12:00.000Z"
+    }
+  ],
+  "daily": [
+    {
+      "date": "2026-06-29",
+      "shifts": 9,
+      "prs": 3
+    },
+    {
+      "date": "2026-06-30",
+      "shifts": 0,
+      "prs": 4
+    },
+    {
+      "date": "2026-07-01",
+      "shifts": 8,
+      "prs": 7
+    }
+  ],
+  "busiestDay": {
+    "date": "2026-07-01",
+    "shifts": 8,
+    "prs": 7
+  },
+  "latestShift": "2026-07-01T17:45:00.000Z",
+  "prTimelines": [
+    {
+      "id": "dellie",
+      "name": "Dellie",
+      "points": [
+        {
+          "date": "2026-06-29",
+          "cumulative": 1
+        },
+        {
+          "date": "2026-06-29",
+          "cumulative": 2
+        },
+        {
+          "date": "2026-06-29",
+          "cumulative": 3
+        },
+        {
+          "date": "2026-06-29",
+          "cumulative": 4
+        },
+        {
+          "date": "2026-06-29",
+          "cumulative": 5
+        },
+        {
+          "date": "2026-06-29",
+          "cumulative": 6
+        },
+        {
+          "date": "2026-06-29",
+          "cumulative": 7
+        },
+        {
+          "date": "2026-06-29",
+          "cumulative": 8
+        },
+        {
+          "date": "2026-06-29",
+          "cumulative": 9
+        },
+        {
+          "date": "2026-06-29",
+          "cumulative": 10
+        },
+        {
+          "date": "2026-06-30",
+          "cumulative": 11
+        },
+        {
+          "date": "2026-06-30",
+          "cumulative": 12
+        },
+        {
+          "date": "2026-06-30",
+          "cumulative": 13
+        },
+        {
+          "date": "2026-06-30",
+          "cumulative": 14
+        },
+        {
+          "date": "2026-06-30",
+          "cumulative": 15
+        },
+        {
+          "date": "2026-06-30",
+          "cumulative": 16
+        },
+        {
+          "date": "2026-06-30",
+          "cumulative": 17
+        },
+        {
+          "date": "2026-06-30",
+          "cumulative": 18
+        },
+        {
+          "date": "2026-06-30",
+          "cumulative": 19
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 20
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 21
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 22
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 23
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 24
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 25
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 26
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 27
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 28
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 29
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 30
+        },
+        {
+          "date": "2026-07-02",
+          "cumulative": 31
+        }
+      ]
+    },
+    {
+      "id": "raspi",
+      "name": "Raspi",
+      "points": [
+        {
+          "date": "2026-06-29",
+          "cumulative": 1
+        },
+        {
+          "date": "2026-06-29",
+          "cumulative": 2
+        },
+        {
+          "date": "2026-06-29",
+          "cumulative": 3
+        },
+        {
+          "date": "2026-06-29",
+          "cumulative": 4
+        },
+        {
+          "date": "2026-06-29",
+          "cumulative": 5
+        },
+        {
+          "date": "2026-06-29",
+          "cumulative": 6
+        },
+        {
+          "date": "2026-06-29",
+          "cumulative": 7
+        },
+        {
+          "date": "2026-06-29",
+          "cumulative": 8
+        },
+        {
+          "date": "2026-06-29",
+          "cumulative": 9
+        },
+        {
+          "date": "2026-06-29",
+          "cumulative": 10
+        },
+        {
+          "date": "2026-06-30",
+          "cumulative": 11
+        },
+        {
+          "date": "2026-06-30",
+          "cumulative": 12
+        },
+        {
+          "date": "2026-06-30",
+          "cumulative": 13
+        },
+        {
+          "date": "2026-06-30",
+          "cumulative": 14
+        },
+        {
+          "date": "2026-06-30",
+          "cumulative": 15
+        },
+        {
+          "date": "2026-06-30",
+          "cumulative": 16
+        },
+        {
+          "date": "2026-06-30",
+          "cumulative": 17
+        },
+        {
+          "date": "2026-06-30",
+          "cumulative": 18
+        },
+        {
+          "date": "2026-06-30",
+          "cumulative": 19
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 20
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 21
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 22
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 23
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 24
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 25
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 26
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 27
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 28
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 29
+        },
+        {
+          "date": "2026-07-02",
+          "cumulative": 30
+        }
+      ]
+    },
+    {
+      "id": "seppo",
+      "name": "Seppo",
+      "points": [
+        {
+          "date": "2026-06-29",
+          "cumulative": 1
+        },
+        {
+          "date": "2026-06-29",
+          "cumulative": 2
+        },
+        {
+          "date": "2026-06-29",
+          "cumulative": 3
+        },
+        {
+          "date": "2026-06-29",
+          "cumulative": 4
+        },
+        {
+          "date": "2026-06-29",
+          "cumulative": 5
+        },
+        {
+          "date": "2026-06-29",
+          "cumulative": 6
+        },
+        {
+          "date": "2026-06-30",
+          "cumulative": 7
+        },
+        {
+          "date": "2026-06-30",
+          "cumulative": 8
+        },
+        {
+          "date": "2026-06-30",
+          "cumulative": 9
+        },
+        {
+          "date": "2026-06-30",
+          "cumulative": 10
+        },
+        {
+          "date": "2026-06-30",
+          "cumulative": 11
+        },
+        {
+          "date": "2026-06-30",
+          "cumulative": 12
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 13
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 14
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 15
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 16
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 17
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 18
+        },
+        {
+          "date": "2026-07-01",
+          "cumulative": 19
+        }
+      ]
+    }
+  ]
+}

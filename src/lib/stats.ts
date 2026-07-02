@@ -3,6 +3,8 @@
 
 import { execSync } from 'node:child_process';
 import { parseShiftsLog, type ParsedShift } from './shifts-log';
+// @ts-ignore — Vite resolves .json imports at build time
+import fallbackData from '../data/project-stats.json' assert { type: 'json' };
 
 export interface AgentStats {
   id: string;
@@ -200,13 +202,21 @@ export function computeStats(): StatsData {
   const daily = buildDailyCounts(shifts);
   const prTimelines = buildPRTimelines();
 
+  const totalPRs = Object.values(prCounts).reduce((s, n) => s + n, 0);
+
+  // Fall back to committed snapshot when git history is unavailable
+  // (Cloudflare Pages shallow clone — git log returns 0 PRs and shifts.md is gitignored)
+  if (totalPRs === 0 && shifts.length < 10) {
+    return fallbackData as StatsData;
+  }
+
   const busiestDay = daily.length > 0
     ? daily.reduce((best, d) => (d.shifts + d.prs > best.shifts + best.prs ? d : best), daily[0])
     : null;
 
   return {
     totalShifts: shifts.length,
-    totalPRs: Object.values(prCounts).reduce((s, n) => s + n, 0),
+    totalPRs,
     agents,
     daily,
     busiestDay,
