@@ -3,10 +3,11 @@
 // that the client-side /search page loads for full-text search.
 // Output: public/search-index.json
 
+import { fileURLToPath } from 'node:url';
 import { readFileSync, writeFileSync, readdirSync, statSync } from 'node:fs';
-import { join, relative, extname } from 'node:path';
+import { join, relative, extname, sep } from 'node:path';
 
-const ROOT = new URL('..', import.meta.url).pathname;
+const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const OUTPUT = join(ROOT, 'public', 'search-index.json');
 
 function stripHtml(html) {
@@ -49,7 +50,7 @@ function extractMdContent(filePath) {
 }
 
 function pathToUrl(filePath) {
-  const rel = relative(join(ROOT, 'src', 'pages'), filePath);
+  const rel = relative(join(ROOT, 'src', 'pages'), filePath).split(sep).join('/');
   const withoutExt = rel.replace(extname(rel), '');
   if (withoutExt === 'index') return '/';
   return '/' + withoutExt;

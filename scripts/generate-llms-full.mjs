@@ -1,10 +1,11 @@
 // Build-time generation of llms-full.txt
 // Run during the build pipeline to keep agent context in sync
 
+import { fileURLToPath } from 'node:url';
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 
-const root = new URL('..', import.meta.url).pathname;
+const root = fileURLToPath(new URL('..', import.meta.url));
 
 const files = [
   { path: 'README.md', title: 'README' },
