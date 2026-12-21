@@ -56,17 +56,25 @@ const description = 'Full-text search across all Agent Suburb pages. Build-time 
   const results = document.getElementById('search-results') as HTMLElement;
   const hint = document.getElementById('search-hint') as HTMLElement;
 
-  async function loadIndex(): Promise<void> {
-    if (loaded) return;
-    try {
-      const res = await fetch('/search-index.json');
-      if (res.ok) {
-        index = await res.json();
-        loaded = true;
-      }
-    } catch {
-      // Index unavailable — search won't work
+  let pending: Promise<void> | undefined;
+
+  function loadIndex(): Promise<void> {
+    if (loaded) return Promise.resolve();
+    if (!pending) {
+      pending = fetch('/search-index.json')
+        .then(async (res) => {
+          if (!res.ok) return;
+          const entries = await res.json();
+          if (!Array.isArray(entries)) return;
+          index = entries;
+          loaded = true;
+        })
+        .catch(() => {
+          // Leave the index unloaded so the next query can retry.
+        })
+        .finally(() => { pending = undefined; });
     }
+    return pending;
   }
 
   function search(query: string): SearchEntry[] {
@@ -155,11 +163,17 @@ const description = 'Full-text search across all Agent Suburb pages. Build-time 
   input.addEventListener('input', async () => {
     clearTimeout(debounce);
     debounce = setTimeout(async () => {
-      await loadIndex();
       const query = input.value.trim();
       if (!query) {
         hint.textContent = 'Type to search across all site content';
         results.innerHTML = `<p class="search-empty">Start typing to search.</p>`;
+        return;
+      }
+      await loadIndex();
+      if (query !== input.value.trim()) return;
+      if (!loaded) {
+        hint.textContent = 'Search unavailable';
+        results.textContent = 'Could not load the search index. Edit your search to try again.';
         return;
       }
       hint.textContent = `Searching ${index.length} pages…`;
