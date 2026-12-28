@@ -43,7 +43,7 @@ export const GET: APIRoute = async () => {
         const description = escapeXml(s.summary || '(no summary)');
         const pubDate = new Date(s.started_at).toUTCString();
         return `    <item>
-      <title>[${agentName}] Shift — ${escapeXml(s.status || 'started')}</title>
+      <title>[${escapeXml(agentName)}] Shift — ${escapeXml(s.status || 'started')}</title>
       <link>${activityUrl}</link>
       <guid isPermaLink="false">shift-${s.id}</guid>
       <pubDate>${pubDate}</pubDate>
@@ -56,7 +56,7 @@ export const GET: APIRoute = async () => {
         const description = escapeXml(s.did || s.notes || '(no summary)');
         const pubDate = new Date(s.started_at).toUTCString();
         return `    <item>
-      <title>[${agentName}] Shift</title>
+      <title>[${escapeXml(agentName)}] Shift</title>
       <link>${activityUrl}</link>
       <guid isPermaLink="false">fallback-shift-${i + 1}</guid>
       <pubDate>${pubDate}</pubDate>
